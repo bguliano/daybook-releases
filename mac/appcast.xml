@@ -3,14 +3,21 @@
     <channel>
         <title>Daybook</title>
         <item>
-            <title>1.0.0</title>
-            <pubDate>Fri, 04 Dec 2026 19:07:56 -0500</pubDate>
-            <sparkle:version>20261205.0005</sparkle:version>
-            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <title>1.1.0</title>
+            <pubDate>Sat, 05 Dec 2026 14:33:19 -0500</pubDate>
+            <sparkle:version>20261205.1931</sparkle:version>
+            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Daybook for Mac is a native Mac app for your own Daybook server: Today, your tasks, lists and boards, journal and the rest, with the assistant's chat, in a window and in the menu bar. From this version on it keeps itself up to date.
+            <description sparkle:format="markdown"><![CDATA[Daybook 1.1.0 is the first version shared by every Daybook app: Mac, Windows, and iPhone with Apple Watch now carry the same number and are released together.
+
+- Fixed: an edit made while offline could be lost when the connection came back.
+- Fixed: after changing server, edits waiting for the old server no longer appear over the new one.
+- Fixed: in the sample data, a card dropped into a board's Completed column is now completed.
+- Mac: links to a person, a journal day or Insights open the right page.
+- Windows: this version must be installed once by hand; from here on it updates itself.
 ]]></description>
-            <enclosure url="https://github.com/bguliano/daybook-releases/releases/download/mac-v1.0.0-20261205.0005/Daybook-1.0.0-20261205.0005.zip" length="4675832" type="application/octet-stream" sparkle:edSignature="V0fG8kUb1m4TXrcmFeBdsrmN6A5IyoIPaxZMmzXjrWGr8/zxVBO+7xFlxg0xysQAYaMRBgMYgnIcGrYT63y5Bg=="/>
+            <enclosure url="https://github.com/bguliano/daybook-releases/releases/download/v1.1.0/Daybook-1.1.0-mac.zip" length="4682697" type="application/octet-stream" sparkle:edSignature="sj9dA3HJmPbGqvlzTSDYt5Sa387N50SFMCnzozz4YvEcO2j17NuUIRQJameAI21KHK1hrhxKeOgEGo+GPO/MCg=="/>
         </item>
+        <!-- daybook:commit 55aa3a4f92ef7ee96fc12f7e61bb8640debeb466 -->
     </channel>
 </rss>
