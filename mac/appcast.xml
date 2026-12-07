@@ -3,21 +3,19 @@
     <channel>
         <title>Daybook</title>
         <item>
-            <title>1.1.0</title>
-            <pubDate>Sat, 05 Dec 2026 14:33:19 -0500</pubDate>
-            <sparkle:version>20261205.1931</sparkle:version>
-            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <title>1.2.0</title>
+            <pubDate>Mon, 07 Dec 2026 12:40:23 -0500</pubDate>
+            <sparkle:version>20261207.1738</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Daybook 1.1.0 is the first version shared by every Daybook app: Mac, Windows, and iPhone with Apple Watch now carry the same number and are released together.
-
-- Fixed: an edit made while offline could be lost when the connection came back.
-- Fixed: after changing server, edits waiting for the old server no longer appear over the new one.
-- Fixed: in the sample data, a card dropped into a board's Completed column is now completed.
-- Mac: links to a person, a journal day or Insights open the right page.
-- Windows: this version must be installed once by hand; from here on it updates itself.
+            <description sparkle:format="markdown"><![CDATA[- Movies page (watchlist, posters, ratings) on the phone and the Mac
+- Tasks can open another app (Opens)
+- Places from anywhere (placeId, add by address, Mac Places tab)
+- A Movies page with posters, watch order and ratings
+- Places by address and tasks that open another app
 ]]></description>
-            <enclosure url="https://github.com/bguliano/daybook-releases/releases/download/v1.1.0/Daybook-1.1.0-mac.zip" length="4682697" type="application/octet-stream" sparkle:edSignature="sj9dA3HJmPbGqvlzTSDYt5Sa387N50SFMCnzozz4YvEcO2j17NuUIRQJameAI21KHK1hrhxKeOgEGo+GPO/MCg=="/>
+            <enclosure url="https://github.com/bguliano/daybook-releases/releases/download/v1.2.0/Daybook-1.2.0-mac.zip" length="5056296" type="application/octet-stream" sparkle:edSignature="MzXx09gGb03P0XDM4OsftqoMwd108g2us7W8EhLcB7yfGmWGzxb8PEuCZTJytdJcIlurTtv32zWT7iWMv633BQ=="/>
         </item>
-        <!-- daybook:commit 55aa3a4f92ef7ee96fc12f7e61bb8640debeb466 -->
+        <!-- daybook:commit de9d7e23b4905afccfb1b280bc7c770464b7678c -->
     </channel>
 </rss>
