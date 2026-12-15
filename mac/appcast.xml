@@ -3,19 +3,20 @@
     <channel>
         <title>Daybook</title>
         <item>
-            <title>1.2.0</title>
-            <pubDate>Mon, 07 Dec 2026 12:40:23 -0500</pubDate>
-            <sparkle:version>20261207.1738</sparkle:version>
-            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <title>1.3.0</title>
+            <pubDate>Tue, 15 Dec 2026 11:44:24 -0500</pubDate>
+            <sparkle:version>20261215.1642</sparkle:version>
+            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- Movies page (watchlist, posters, ratings) on the phone and the Mac
-- Tasks can open another app (Opens)
-- Places from anywhere (placeId, add by address, Mac Places tab)
-- A Movies page with posters, watch order and ratings
-- Places by address and tasks that open another app
+            <description sparkle:format="markdown"><![CDATA[- Contacts on tasks, contact search, and sharing the iPhone's contacts
+- Rewards near me (branches, Nearby Alerts, reward geofences)
+- Rewards track deals as well as birthday rewards
+- Foresight cell on Today
+- Contacts on tasks in the editor
+- Foresight on Today, deals and nearby places on Rewards
 ]]></description>
-            <enclosure url="https://github.com/bguliano/daybook-releases/releases/download/v1.2.0/Daybook-1.2.0-mac.zip" length="5056296" type="application/octet-stream" sparkle:edSignature="MzXx09gGb03P0XDM4OsftqoMwd108g2us7W8EhLcB7yfGmWGzxb8PEuCZTJytdJcIlurTtv32zWT7iWMv633BQ=="/>
+            <enclosure url="https://github.com/bguliano/daybook-releases/releases/download/v1.3.0/Daybook-1.3.0-mac.zip" length="5324830" type="application/octet-stream" sparkle:edSignature="Np5iv91cYsrvNgwPSAhnVUr9s6LCBFZJNqKZuAQDi2FE670wbdWlR4NizdWasv2HijS4udDiGDE8LqqJGMEcDw=="/>
         </item>
-        <!-- daybook:commit de9d7e23b4905afccfb1b280bc7c770464b7678c -->
+        <!-- daybook:commit fefbac612f24a8ebc33c94ec5a670ae04e88f336 -->
     </channel>
 </rss>
