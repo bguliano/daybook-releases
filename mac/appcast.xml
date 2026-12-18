@@ -3,16 +3,20 @@
     <channel>
         <title>Daybook</title>
         <item>
-            <title>1.4.0</title>
-            <pubDate>Wed, 16 Dec 2026 18:43:18 -0500</pubDate>
-            <sparkle:version>20261216.2341</sparkle:version>
-            <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+            <title>1.5.0</title>
+            <pubDate>Fri, 18 Dec 2026 02:13:31 -0500</pubDate>
+            <sparkle:version>20261218.0711</sparkle:version>
+            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- "Skip if Missed" for repeating tasks
-- Skip if missed for repeating tasks
+            <description sparkle:format="markdown"><![CDATA[- Focus timers on tasks, and who probably sent a mail scan
+- Deliveries page and Today tile, highlight flag on Overdue and Done
+- Today as an agenda, glance tiles, two-chip rows
+- One icon, one meaning
+- A Deliveries page for packages and postal mail, with a Today tile
+- Today as an agenda, two-chip task rows
 ]]></description>
-            <enclosure url="https://github.com/bguliano/daybook-releases/releases/download/v1.4.0/Daybook-1.4.0-mac.zip" length="5341396" type="application/octet-stream" sparkle:edSignature="3gluLzj6r/3Jaf+icEiP1Cutn97Qj8WxGE8fASJN2/9pMILYhwUVtp7NDYVQA9toqWv0uyK+jDIka164SLkrCA=="/>
+            <enclosure url="https://github.com/bguliano/daybook-releases/releases/download/v1.5.0/Daybook-1.5.0-mac.zip" length="5994569" type="application/octet-stream" sparkle:edSignature="3g5CMCTRjOCDsUagtQrNYh7e4omemZRLVwOfwz6qskKPv4OoXJta91QVHXmqOESoutpuxVRQ4yDFStCwceVUBQ=="/>
         </item>
-        <!-- daybook:commit c3d0e7a3ffcc61cf991085b3cb7736716c0639ca -->
+        <!-- daybook:commit cd601cf0dfc28b9c18c972b38ba101953c5345b5 -->
     </channel>
 </rss>
