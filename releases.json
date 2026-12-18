@@ -1,9 +1,9 @@
 {
- "version": "1.5.0",
- "web": "afaf5bf6b7eaad670739675e78965b009fb41718",
+ "version": "1.6.0",
+ "web": "afc0d387db507220158e7266523ccd904bdc791b",
  "commits": {
-  "apple": "cd601cf0dfc28b9c18c972b38ba101953c5345b5",
-  "windows": "f0b03ab3ade2ac615c49818782427d321b773024"
+  "apple": "8fdae71ed583a229005c0b782cded653b0813701",
+  "windows": "f303600a44652096213f875ddb5eae09677c5cab"
  },
- "at": "2026-12-18T07:38:39.638Z"
+ "at": "2026-12-18T18:07:35.993Z"
 }
