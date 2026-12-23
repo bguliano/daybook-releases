@@ -3,15 +3,22 @@
     <channel>
         <title>Daybook</title>
         <item>
-            <title>1.8.0</title>
-            <pubDate>Sat, 19 Dec 2026 11:43:08 -0500</pubDate>
-            <sparkle:version>20261219.1641</sparkle:version>
-            <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
+            <title>1.9.0</title>
+            <pubDate>Wed, 23 Dec 2026 12:19:10 -0500</pubDate>
+            <sparkle:version>20261223.1716</sparkle:version>
+            <sparkle:shortVersionString>1.9.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- Improvements and fixes.
+            <description sparkle:format="markdown"><![CDATA[- Focus time, Taxes, the assistant's page conversation first, Save as Idea
+- A few suggestions a day, tasks moved twice ask, Ideas and Medications
+- The assistant's page, handing over tasks, side tasks, pausing reminders, and people and place suggestions
+- Notifications show whole titles and text
+- The Show switch in Tag Purchases stays put when the list changes length
+- Focus time, a tax planner, and a simpler assistant page
+- Ideas, Medications, tasks moved twice ask, and all suggestions in one place
+- The assistant's page, side tasks and handing over tasks, pausing reminders, people and place suggestions
 ]]></description>
-            <enclosure url="https://github.com/bguliano/daybook-releases/releases/download/v1.8.0/Daybook-1.8.0-mac.zip" length="6024620" type="application/octet-stream" sparkle:edSignature="PFY3TnijKqn1aZYvwbajIlSzc/+I0JkIAM0Bm1N+W5i32ytU3VhaRLX4q5FSHAIz4p0VFDplPR6WCHDmJbzRCA=="/>
+            <enclosure url="https://github.com/bguliano/daybook-releases/releases/download/v1.9.0/Daybook-1.9.0-mac.zip" length="8383837" type="application/octet-stream" sparkle:edSignature="SIlAYK+F242YZtWxc3kKhIoeA8Bl6S46fPklOnogenD7kL/0NwvErLJg/uJGTiJOvE6CrHoEJQ6CvD9M7/CeBw=="/>
         </item>
-        <!-- daybook:commit 3a444219f4a020c96767a357d6b65a739de9b799 -->
+        <!-- daybook:commit 5416f8e785df2b5d6aea39c75944dbbe62840983 -->
     </channel>
 </rss>
