@@ -3,16 +3,15 @@
     <channel>
         <title>Daybook</title>
         <item>
-            <title>1.11.0</title>
-            <pubDate>Mon, 28 Dec 2026 05:14:45 -0500</pubDate>
-            <sparkle:version>20261228.1012</sparkle:version>
-            <sparkle:shortVersionString>1.11.0</sparkle:shortVersionString>
+            <title>1.12.0</title>
+            <pubDate>Tue, 29 Dec 2026 02:44:11 -0500</pubDate>
+            <sparkle:version>20261229.0742</sparkle:version>
+            <sparkle:shortVersionString>1.12.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- Recipes page
-- Recipes, a page beside Food
+            <description sparkle:format="markdown"><![CDATA[- Improvements and fixes.
 ]]></description>
-            <enclosure url="https://github.com/bguliano/daybook-releases/releases/download/v1.11.0/Daybook-1.11.0-mac.zip" length="8709597" type="application/octet-stream" sparkle:edSignature="8StW5AK9VfFtmL89Kdl26p/j4YAZNnpSVYvg4lEo/WZoGRv5iV84+T4wzhENYjKLcQ4KSNHWe27glLpR7yD/BQ=="/>
+            <enclosure url="https://github.com/bguliano/daybook-releases/releases/download/v1.12.0/Daybook-1.12.0-mac.zip" length="8709606" type="application/octet-stream" sparkle:edSignature="1WkYGcmZ9ZbZgi+GejnrkupDnUB7zhaRPYx2MOtiwPNP98MRp00BFHw1YDwIMUXWTlLe28R3dNKO8Jo6DdecDA=="/>
         </item>
-        <!-- daybook:commit f12bc8235c5dfd9780052cb7683b098f67cb9d4c -->
+        <!-- daybook:commit 8d261610f58f952d54e50b61a1261c038571f824 -->
     </channel>
 </rss>
