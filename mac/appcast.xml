@@ -3,15 +3,16 @@
     <channel>
         <title>Daybook</title>
         <item>
-            <title>1.13.0</title>
-            <pubDate>Thu, 31 Dec 2026 12:44:18 -0500</pubDate>
-            <sparkle:version>20261231.1742</sparkle:version>
-            <sparkle:shortVersionString>1.13.0</sparkle:shortVersionString>
+            <title>1.14.0</title>
+            <pubDate>Fri, 01 Jan 2027 20:44:57 -0500</pubDate>
+            <sparkle:version>20270102.0142</sparkle:version>
+            <sparkle:shortVersionString>1.14.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- Improvements and fixes.
+            <description sparkle:format="markdown"><![CDATA[- Quick add keeps what was typed as typed
+- Quick add keeps what you type as one task
 ]]></description>
-            <enclosure url="https://github.com/bguliano/daybook-releases/releases/download/v1.13.0/Daybook-1.13.0-mac.zip" length="8709590" type="application/octet-stream" sparkle:edSignature="cepb3xS2tjO2PofmLEKwtp3jLsDTAAx1/ffLsZmbrN2ldL6mSzzUMYnpid7V//YFhLOHkbDyp7fp3PETDm0lAw=="/>
+            <enclosure url="https://github.com/bguliano/daybook-releases/releases/download/v1.14.0/Daybook-1.14.0-mac.zip" length="8709864" type="application/octet-stream" sparkle:edSignature="xxYj5ZDJjOlR6Zmk2gEslhMk9l41hVUCqq0LcKvSF4Jq78RAt7uWD89EhHY2I+nc7o8YCbvbbfigndNYT1aaBQ=="/>
         </item>
-        <!-- daybook:commit 13c7542d702c6d59152c92f0dddbd4747cfe18ad -->
+        <!-- daybook:commit 5db8f2d44b9d43a10962ea69248419695a9554fc -->
     </channel>
 </rss>
